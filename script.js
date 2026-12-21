@@ -23,7 +23,6 @@ const PROJETOS = [
   },
 ];
 
-const EMAIL = "";
 
 const grade = document.querySelector(".grade");
 const filtros = document.querySelector(".filtros");
@@ -86,9 +85,3 @@ hamburger.addEventListener("click", () =>
 nav.addEventListener("click", (e) => {
   if (e.target.closest("a")) abrirMenu(false);
 });
-
-if (EMAIL) {
-  const link = document.querySelector(".email");
-  link.href = `mailto:${EMAIL}`;
-  link.hidden = false;
-}

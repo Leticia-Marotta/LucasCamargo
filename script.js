@@ -4,7 +4,11 @@ const PROJETOS = [
     titulo: "Copo personalizado - Fortaleza EC",
     categoria: "Produtos",
   },
-  { id: "114356563", titulo: "Projeto 2", categoria: "Designs" },
+  {
+    id: "114356563",
+    titulo: "100 anos mordenismo afro brasileiro",
+    categoria: "Designs",
+  },
   {
     id: "114355687",
     titulo: "Notas, passagens, poemas",
@@ -22,7 +26,6 @@ const PROJETOS = [
     categoria: "Identidade visual",
   },
 ];
-
 
 const grade = document.querySelector(".grade");
 const filtros = document.querySelector(".filtros");

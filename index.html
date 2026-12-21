@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas Camargo | Design Gráfico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="body">
+  <header class="header">
+    <a class="header-logo title" href="#home">Lucas Camargo</a>
+
+    <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false"
+      aria-controls="nav-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="header-nav" id="nav-menu">
+      <li><a href="#home" class="header-a">Início</a></li>
+      <li><a href="#projetos" class="header-a">Projetos</a></li>
+      <li><a href="#sobre" class="header-a">Sobre</a></li>
+      <li><a href="#contato" class="header-a-button">Contato</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <div class="home" id="home">
+      <div class="row-reverse banner-rosa">
+        <div class="first-home-banner">
+          <h1 class="title titulo-principal">Ideias com <em>forma</em>, <em>cor</em> e <em>intenção</em></h1>
+          <p class="subtitle">Identidade visual, peças gráficas e projetos digitais</p>
+          <a class="entre-em-contato-button" href="#projetos">Ver projetos</a>
+        </div>
+        <img class="imagem-home" src="./assets/fotoLucas.jfif" alt="Foto de perfil de Lucas Camargo">
+      </div>
+
+      <div class="row cards">
+        <div class="card-home">
+          <i class="fa-solid fa-location-dot icon"></i>
+          <p class="paragraph">São Paulo</p>
+        </div>
+        <div class="card-home">
+          <i class="fa-solid fa-pen-nib icon"></i>
+          <p class="paragraph">Designer gráfico</p>
+        </div>
+        <div class="card-home">
+          <i class="fa-solid fa-graduation-cap icon"></i>
+          <p class="paragraph">Design na UFMG</p>
+        </div>
+      </div>
+
+      <div class="row second-home-banner" id="sobre">
+        <h2 class="title">Sobre o Lucas</h2>
+        <p class="paragraph">Designer gráfico com passagem pela UFMG. Trabalha com identidade visual e aplicação de
+          marca em diferentes formatos, do material gráfico ao site.</p>
+      </div>
+    </div>
+
+    <section class="projetos" id="projetos">
+      <h2 class="title">Projetos</h2>
+      <div class="filtros" role="group" aria-label="Filtrar projetos" hidden></div>
+      <div class="grade"></div>
+      <a class="entre-em-contato-button" href="https://www.behance.net/lucasocamargo" target="_blank" rel="noopener">Ver
+        tudo no Behance</a>
+    </section>
+
+    <section class="contato" id="contato">
+      <h2 class="title">Vamos conversar?</h2>
+      <div class="row-always">
+        <a class="redes-sociais" href="https://www.behance.net/lucasocamargo" target="_blank" rel="noopener"
+          aria-label="Behance">
+          <i class="fa-brands fa-behance"></i>
+        </a>
+        <a class="redes-sociais" href="https://www.linkedin.com/in/lucas-camargo-a4525b4a/" target="_blank"
+          rel="noopener" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a class="redes-sociais email" aria-label="E-mail" hidden>
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a class="redes-sociais" href="https://www.facebook.com/lucasocamargo" target="_blank" rel="noopener"
+          aria-label="Facebook">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- <footer class="row-always">
+        <p>Desenvolvido por</p>
+        <a href="https://www.instagram.com/l.m.code/" target="_blank" rel="noopener">
+            <img class="logodev" src="./assets/LogoDev.png" alt="Logo Techs" width="150">
+        </a>
+    </footer> -->
+</body>
+
+</html>
